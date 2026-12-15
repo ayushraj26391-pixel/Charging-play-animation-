@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Charging Play</string>
+    <string name="tab_animations">Animations</string>
+    <string name="tab_status_bar">Status Bar</string>
+    <string name="tab_alarm">Alarm &amp; Media</string>
+    <string name="tab_battery">Battery Lab</string>
+    <string name="cd_charging_preview">Live charging animation preview</string>
+    <string name="cd_battery_saver">Toggle Battery Saver settings</string>
+    <string name="cd_launch_play">Launch full-screen Charging Play</string>
+    <string name="cd_close_play">Exit full-screen Charging Play</string>
+    <string name="cd_dynamic_island">Interactive Dynamic Island pill</string>
+</resources>

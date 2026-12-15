@@ -1,0 +1,6 @@
+{
+  "name": "Charging Play",
+  "description": "Custom charging animations, status bar & Dynamic Island styles, full battery alarm, sound & photo themes, and live battery health & charging speed monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
